@@ -1,29 +1,29 @@
 {
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "series": {
   "DGS10": {
-   "date": "2026-12-08",
-   "value": 5.01,
+   "date": "2026-12-09",
+   "value": 4.92,
    "monthAgo": {
-    "date": "2026-11-06",
-    "value": 4.86
+    "date": "2026-11-09",
+    "value": 4.88
    },
    "yearAgo": {
-    "date": "2025-12-08",
-    "value": 4.17
+    "date": "2025-12-09",
+    "value": 4.18
    }
   },
   "DGS2": {
-   "date": "2026-12-08",
-   "value": 4.83,
+   "date": "2026-12-09",
+   "value": 4.78,
    "monthAgo": {
-    "date": "2026-11-06",
-    "value": 4.51
+    "date": "2026-11-09",
+    "value": 4.56
    },
    "yearAgo": {
-    "date": "2025-12-08",
-    "value": 3.57
+    "date": "2025-12-09",
+    "value": 3.61
    }
   },
   "DFEDTARU": {
@@ -51,15 +51,15 @@
    }
   },
   "CPIAUCSL": {
-   "date": "2026-10-01",
-   "value": 337.476,
+   "date": "2026-11-01",
+   "value": 337.196,
    "monthAgo": {
-    "date": "2026-09-01",
-    "value": 336.298
+    "date": "2026-10-01",
+    "value": 337.476
    },
    "yearAgo": {
-    "date": "2025-09-01",
-    "value": 324.245
+    "date": "2025-11-01",
+    "value": 325.063
    }
   },
   "PCEPILFE": {
