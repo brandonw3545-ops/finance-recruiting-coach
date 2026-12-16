@@ -1,52 +1,52 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "series": {
   "DGS10": {
-   "date": "2026-12-11",
-   "value": 4.88,
+   "date": "2026-12-14",
+   "value": 4.86,
    "monthAgo": {
-    "date": "2026-11-10",
-    "value": 4.98
+    "date": "2026-11-13",
+    "value": 5.15
    },
    "yearAgo": {
-    "date": "2025-12-11",
-    "value": 4.14
+    "date": "2025-12-12",
+    "value": 4.19
    }
   },
   "DGS2": {
-   "date": "2026-12-11",
-   "value": 4.74,
+   "date": "2026-12-14",
+   "value": 4.72,
    "monthAgo": {
-    "date": "2026-11-10",
-    "value": 4.73
+    "date": "2026-11-13",
+    "value": 4.88
    },
    "yearAgo": {
-    "date": "2025-12-11",
+    "date": "2025-12-12",
     "value": 3.52
    }
   },
   "DFEDTARU": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "value": 4.25,
    "monthAgo": {
-    "date": "2026-11-14",
+    "date": "2026-11-15",
     "value": 4
    },
    "yearAgo": {
-    "date": "2025-12-14",
+    "date": "2025-12-15",
     "value": 3.75
    }
   },
   "DFEDTARL": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "value": 4,
    "monthAgo": {
-    "date": "2026-11-14",
+    "date": "2026-11-15",
     "value": 3.75
    },
    "yearAgo": {
-    "date": "2025-12-14",
+    "date": "2025-12-15",
     "value": 3.5
    }
   },
